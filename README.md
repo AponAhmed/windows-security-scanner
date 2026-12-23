@@ -75,3 +75,7 @@ powershell -ExecutionPolicy Bypass -File .\Security-Audit.ps1 -Admin -Deep -Fix 
 - This does not replace antivirus. Also run a Microsoft Defender offline scan now and then.
 - A PASS means that check found no problem. It does not prove the PC is completely safe.
 - WARN does not always mean danger. Developer tools are often unsigned.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
