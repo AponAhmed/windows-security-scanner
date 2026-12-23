@@ -1,0 +1,5 @@
+# Results describe the scanned PC. Never publish them.
+Security-Report-*
+Fix-Log-*
+*.txt
+*.log
