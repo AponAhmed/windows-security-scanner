@@ -1,10 +1,26 @@
-﻿# Security Scanner and Fixer
+# Security Scanner and Fixer
 
 Scans this Windows PC for security problems in a terminal window, then lets you choose what to fix.
 
 - Scanning only reads settings.
 - A fix is made only after you choose it **and** answer Y.
 - Each fix is saved in a log together with the command that undoes it.
+
+## Screenshots
+
+These images show the tool's screens with example data, not a real PC.
+
+**Menu**
+
+![Menu with deep scan, quick scan, scan only, app updates and reports](screenshots/menu.png)
+
+**Scan results** (shortened)
+
+![Scan results marked PASS, WARN, FAIL and INFO, with a suggested fix under each problem](screenshots/scan.png)
+
+**Choosing fixes**
+
+![List of fixes, with a yes or no question and an undo command for each one](screenshots/fix.png)
 
 ## How to run
 
